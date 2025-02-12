@@ -31,7 +31,9 @@ As a customer, I want to report incorrect data if I notice a restaurant’s hygi
 As a restaurant owner, I want to update my restaurant’s contact information and business hours so customers have accurate details.<br/>
 As a restaurant owner, I want to upload proof of hygiene improvements after a violation so I can rebuild customer trust.<br/>
 As a restaurant owner, I want to view my hygiene inspection history so I can track my compliance.<br/>
-As a restaurant owner, I want to dispute incorrect inspection results through an appeal process.<br/>
+As a restaurant owner, I want to dispute incorrect inspection results through an appeal process via ticket submission.<br/>
+
+As a moderator, I want to get update on report tickets from either customer or restaurant owner so that I can make change to the restaurant profiles. That ensures that restaurant listings, user reviews, and safety ratings are accurate and up-to-date.<br/>
 
 ### User Profiles
 As a customer, I want a user profile that includes my dining preferences so that I can connect with like-minded customers.<br/>
