@@ -25,11 +25,13 @@ As a restaurant owner, I want to recover my account via my email or username if 
 
 ### Restaurant Profiles
 As a customer, I want to view detailed restaurant profiles so that I can make informed dining decisions.<br/>
+As a customer, I want to report incorrect data if I notice a restaurant’s hygiene rating is outdated or incorrect.<br/>
 
 
 As a restaurant owner, I want to update my restaurant’s contact information and business hours so customers have accurate details.<br/>
 As a restaurant owner, I want to upload proof of hygiene improvements after a violation so I can rebuild customer trust.<br/>
 As a restaurant owner, I want to view my hygiene inspection history so I can track my compliance.<br/>
+As a restaurant, I want to dispute incorrect inspection results through an appeal process.<br/>
 
 ### User Profiles
 As a customer, I want a user profile that includes my dining preferences so that I can connect with like-minded customers.<br/>
@@ -42,6 +44,15 @@ As a customer, I want to search for restaurants by location and hygiene rating s
 As a customer, I want to bookmark my favorite restaurants.<br/>
 As a customer, I want to set a minimum hygiene rating threshold when searching for restaurants so I only see highly rated options.<br/>
 As a customer, I want to compare multiple restaurants’ hygiene ratings side by side to make an informed decision.<br/>
+
+### Comments/Review Capability
+As a customer, I want to share my experience at restaurant by posting comments.<br/>
+As a customer, I want to DM other customers to get detailed insights on restaurant cleanliness.<br/>
+
+As a restaurant, I want to respond to customer reviews to manage my reputation.<br/>
+
+As a moderator, I want to delete user comments or replies for community guideline violations so that the community remains respectful.<br/>
+
 
 
 
