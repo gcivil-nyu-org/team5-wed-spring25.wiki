@@ -11,8 +11,8 @@ For our application, users are people looking for a safe place to eat, whether f
 
 ### Restaurant Owners
 For our application, restaurant owners are individuals or businesses responsible for managing dining establishments. They are interested in maintaining high food safety standards, improving customer trust, and ensuring compliance with health regulations. They may also use the platform to monitor feedback, address customer concerns, and enhance their restaurant’s reputation.
-### Admin
-Admins are responsible for overseeing and managing the platform. They ensure that restaurant listings, user reviews, and safety ratings are accurate and up-to-date. Their role includes verifying information, handling user reports, and maintaining system integrity to provide a seamless experience for both customers and restaurant owners.
+### Moderators
+Moderators are responsible for overseeing and managing the platform. They ensure that restaurant listings, user reviews, and safety ratings are accurate and up-to-date. Their role includes verifying information, handling user reports, and maintaining system integrity to provide a seamless experience for both customers and restaurant owners.
 ## Epics
 ### Account Management
 As a customer, I want to sign up my account by providing my email, username, and password.<br/>
