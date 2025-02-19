@@ -12,7 +12,7 @@
 ![](https://github.com/gcivil-nyu-org/team5-wed-spring25/blob/main/assets/imgs/user_UML.jpg)
 ![](https://github.com/gcivil-nyu-org/team5-wed-spring25/blob/main/assets/imgs/user_dm_UML.jpg)
 ---
-## Restaurant Owner Persona:
+### Restaurant Owner Persona:
 ---
 ![](https://github.com/gcivil-nyu-org/team5-wed-spring25/blob/main/assets/imgs/owner_UML.jpg)
 ---
