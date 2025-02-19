@@ -2,7 +2,7 @@
 ---
 ## High Level Context Diagram
 
-![SWE_Context_Diagram.pdf](https://github.com/user-attachments/files/18876903/SWE_Context_Diagram.pdf)
+![SWE_Context_Diagrams](https://github.com/user-attachments/assets/b83d3056-4f46-4f6b-ae9e-486868f5d7e3)
 
 ## User Personas
 
