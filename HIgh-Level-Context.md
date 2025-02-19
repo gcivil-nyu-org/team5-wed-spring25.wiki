@@ -2,7 +2,7 @@
 ---
 ## High Level Context Diagram
 
-![](https://github.com/gcivil-nyu-org/team5-wed-spring25/blob/main/assets/imgs/context_diagram.jpg)
+![SWE_Context_Diagram.pdf](https://github.com/user-attachments/files/18876903/SWE_Context_Diagram.pdf)
 
 ## User Personas
 
