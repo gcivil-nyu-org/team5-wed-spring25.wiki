@@ -3,7 +3,8 @@
 
 ## Activity Diagrams:
 ---
-
+![](https://github.com/gcivil-nyu-org/team5-wed-spring25/blob/main/assets/imgs/activity_diagrams.jpg)
+---
 
 
 ## Social Capability Design Diagrams:
