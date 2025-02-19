@@ -1,6 +1,6 @@
 # High Level Design
 ---
-## Architecture
+## Architecture:
 ---
 
 
@@ -9,5 +9,5 @@
 
 
 
-## Chat/Comment/Review Capability
+## Chat/Comment/Review Capability Design Diagrams:
 ---
