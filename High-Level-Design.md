@@ -9,5 +9,5 @@
 
 
 
-## Chat/Comment/Review Capability Design Diagrams:
+## Social Capability Design Diagrams:
 ---
