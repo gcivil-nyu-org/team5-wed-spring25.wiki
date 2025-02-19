@@ -1,8 +1,5 @@
 # High Level Design
 ---
-## Architecture:
----
-
 
 ## Activity Diagrams:
 ---
